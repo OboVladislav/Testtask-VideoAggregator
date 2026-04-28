@@ -1,0 +1,16 @@
+[project]
+name = "videoaggregator"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "tabulate>=0.10.0",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=1.20.2",
+    "pycodestyle>=2.14.0",
+    "pytest>=9.0.3",
+    "types-tabulate>=0.10.0.20260408",
+]
